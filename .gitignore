@@ -1,0 +1,54 @@
+# Documents never belong in this repository, not even by accident.
+# Synthetic test documents are generated from a seed, so none need storing.
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.msg
+*.eml
+*.pst
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+*.heic
+
+# Cases, exports, databases and keys
+cases/
+exports/
+quarantine/
+*.sqlite
+*.sqlite3
+*.db
+*.key
+*.pem
+*.pfx
+.env
+.env.*
+
+# Models are downloaded and checked by a setup step
+models/
+*.onnx
+*.traineddata
+*.safetensors
+
+# Generated output
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+build/
+dist/
+benchmark-output/
+*.log
+
+# Editors and Windows
+.vscode/
+.idea/
+.claude/settings.local.json
+Thumbs.db
+desktop.ini
